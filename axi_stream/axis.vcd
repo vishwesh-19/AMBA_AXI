@@ -1,0 +1,191 @@
+$date
+	Thu Jun 26 14:06:15 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module axis_tb $end
+$var wire 1 ! t_last $end
+$var wire 8 " dout [7:0] $end
+$var reg 1 # clk $end
+$var reg 8 $ din [7:0] $end
+$var reg 1 % new_data $end
+$var reg 1 & resetn $end
+$scope module A0 $end
+$var wire 1 # clk $end
+$var wire 8 ' data_in [7:0] $end
+$var wire 1 % new_data $end
+$var wire 1 & resetn $end
+$var wire 1 ( t_valid $end
+$var wire 1 ) t_ready $end
+$var wire 1 ! t_last $end
+$var wire 8 * m_axis_tdata [7:0] $end
+$var wire 8 + dout [7:0] $end
+$scope module M0 $end
+$var wire 1 # clk $end
+$var wire 8 , data_in [7:0] $end
+$var wire 1 % new_data $end
+$var wire 1 & resetn $end
+$var wire 1 ) m_axis_tready $end
+$var parameter 32 - IDLE $end
+$var parameter 32 . TX $end
+$var reg 2 / byte_count [1:0] $end
+$var reg 8 0 m_axis_tdata [7:0] $end
+$var reg 1 ! m_axis_tlast $end
+$var reg 1 ( m_axis_tvalid $end
+$var reg 1 1 next $end
+$var reg 1 2 state $end
+$upscope $end
+$scope module S0 $end
+$var wire 1 # clk $end
+$var wire 1 & resetn $end
+$var wire 1 ! s_axi_tlast $end
+$var wire 1 ( s_axi_tvalid $end
+$var wire 8 3 s_axis_tdata [7:0] $end
+$var wire 1 ) s_axis_tready $end
+$var parameter 32 4 IDLE $end
+$var parameter 32 5 READY $end
+$var reg 1 6 next $end
+$var reg 8 7 s_axis_dout [7:0] $end
+$var reg 1 8 state $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1 5
+b0 4
+b1 .
+b0 -
+$end
+#0
+$dumpvars
+08
+bx 7
+x6
+bx 3
+02
+01
+bx 0
+bx /
+b0 ,
+bx +
+bx *
+0)
+x(
+b0 '
+0&
+0%
+b0 $
+1#
+bx "
+x!
+$end
+#5000
+0#
+11
+b1 $
+b1 '
+b1 ,
+1%
+1&
+#10000
+06
+x)
+x8
+b0 /
+0!
+0(
+12
+1#
+#15000
+0#
+#20000
+16
+1(
+0)
+08
+1#
+b11 $
+b11 '
+b11 ,
+#25000
+0#
+#30000
+1)
+18
+1#
+b1010 $
+b1010 '
+b1010 ,
+#35000
+0#
+#40000
+b1 /
+b1011 *
+b1011 0
+b1011 3
+1#
+b1011 $
+b1011 '
+b1011 ,
+#45000
+0#
+#50000
+b1011 "
+b1011 +
+b1011 7
+b10 /
+b1100 *
+b1100 0
+b1100 3
+1#
+b1100 $
+b1100 '
+b1100 ,
+#55000
+0#
+#60000
+01
+b11 /
+b1110 *
+b1110 0
+b1110 3
+b1100 "
+b1100 +
+b1100 7
+1#
+b1110 $
+b1110 '
+b1110 ,
+#65000
+0#
+#70000
+06
+11
+b1110 "
+b1110 +
+b1110 7
+1!
+b0 /
+02
+1#
+#75000
+0#
+#80000
+12
+0!
+0(
+0)
+08
+1#
+#85000
+0#
+#90000
+16
+1(
+1#
